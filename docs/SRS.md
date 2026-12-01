@@ -84,6 +84,8 @@ resale marketplaces, and physical access-control hardware.
 | Error Handling Doc | Team   | [./ERROR_HANDLING.md](./ERROR_HANDLING.md)                  | Normative   |
 | OpenAPI Spec       | Team   | [./openapi.yaml](./openapi.yaml)                            | Normative   |
 | Concurrency Patterns Doc | Team | [./CONCURRENCY_PATTERNS.md](./CONCURRENCY_PATTERNS.md) | Informative |
+| Data Model Doc | Team | [./DATA_MODEL.md](./DATA_MODEL.md) | Normative |
+| Security Model Doc | Team | [./SECURITY_MODEL.md](./SECURITY_MODEL.md) | Normative |
 | RFC 9457 Problem Details for HTTP APIs | IETF | https://www.rfc-editor.org/rfc/rfc9457 | Normative |
 
 ## 2. Product Overview
