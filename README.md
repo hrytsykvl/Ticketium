@@ -20,4 +20,6 @@ Ticketium lets organizers create events and set seat capacities, while buyers br
   View the spec in [Swagger Editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/hrytsykvl/Ticketium/main/docs/openapi.yaml).
 - [Error Scenarios](docs/ERROR_SCENARIOS.md) ([PDF](docs/ERROR_SCENARIOS.pdf)) — request, error response and client reaction for every error of every endpoint.
 - [Concurrency Patterns](docs/CONCURRENCY_PATTERNS.md) — 7 concurrency flows (sequence diagrams) using concurrency and distributed transaction patterns: distributed lock, saga, TCC, outbox, idempotency and more.
+- [Data Model](docs/DATA_MODEL.md) — core & operational ER diagrams, entity descriptions and invariants, data classification & retention policy (PCI DSS / GDPR / financial audit), and consensus, batching, streaming & consistency architecture.
 - [Resiliency Model](docs/RMA.md) ([RMA workbook](docs/RMA_WORKBOOK.xlsx)) — Component Interaction Diagram with 8 interactions and a failure model of 31 failures rated by risk (RMA).
+- [Security Model](docs/SECURITY_MODEL.md) — system & workflow DFDs, trust boundaries, STRIDE / OWASP API Top 10 threat model across 3 core workflows (20 threats), and a minimal mitigation plan for the top 12 critical and high threats.
